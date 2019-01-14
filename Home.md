@@ -1,4 +1,4 @@
-Mikro-elektromechanikai rendszer: 
+Mikro-elektromechanikai rendszer: SenseSystem
 
 Leírás:
 
