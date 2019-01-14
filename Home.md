@@ -45,10 +45,15 @@ SenseSystem(GUI.py): Egy tkinter alapú osztály.
 	Ha a rendzser még nem fut akkor "auto" = True, és egy új szálon elindítja a cycle-t.
 
 *cycle:
+
 	* bekapcsolja a kijelzőt.
+
 	* létrehoz egy időzített eseményt ami a senseActivate-t futtatja
+
 	* ezt az esemény addig futtatja amíg "auto" = True
+
 	* amikor végez kikapcsolja a kijelzőt
+
 
 SSense: Sensehat üzemeltetés
 
