@@ -26,7 +26,7 @@ SenseSystem(GUI.py): Egy tkinter alapú osztály.
 	3. megjeleníti az ablakot
 	4. createWidgets(): létrehozza a widgeteket  
 
-*createWidgets:
+* createWidgets:
 
 	* tempUILabel és tempUIEntry: 1. sor várt hőmérséklet bemenet, a bevitel a validateTemp segítségévelvan korlátozva.
 
@@ -41,10 +41,10 @@ SenseSystem(GUI.py): Egy tkinter alapú osztály.
  	* quitButton: kilépés
 
 
-*autoRun:
+* autoRun:
 	Ha a rendzser még nem fut akkor "auto" = True, és egy új szálon elindítja a cycle-t.
 
-*cycle:
+* cycle:
 
 	* bekapcsolja a kijelzőt.
 
@@ -59,11 +59,11 @@ SSense: Sensehat üzemeltetés
 
 TOLERANCE = 2.0: rendszer toleranciája hogy elkerülje a célértéek körül a folyamatos váltásokat.
 
-*konstruktor: sense nevű SenseHat objektum létrehozása.
+* konstruktor: sense nevű SenseHat objektum létrehozása.
 
-*tempStr / humStr: hőmérséklet/páratartalom átadása a UI-nak.
+* tempStr / humStr: hőmérséklet/páratartalom átadása a UI-nak.
 
-*senseActivate: beolvassa a hőmérsékletet és a páratartalmat a szenzorokról, majd a ezek alapján eldönti hogy mely szabályozó eszközök elindítására kell parancsaot küldeni a szerver eszköznek (locSend alapján). 
+* senseActivate: beolvassa a hőmérsékletet és a páratartalmat a szenzorokról, majd a ezek alapján eldönti hogy mely szabályozó eszközök elindítására kell parancsaot küldeni a szerver eszköznek (locSend alapján). 
 
 Client.py:
 	locSend: a szervernek a megadott üzenetet elküldi.
