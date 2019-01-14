@@ -27,6 +27,7 @@ SenseSystem(GUI.py): Egy tkinter alapú osztály.
 	4. createWidgets(): létrehozza a widgeteket  
 
 *createWidgets:
+
 	* tempUILabel és tempUIEntry: 1. sor várt hőmérséklet bemenet, a bevitel a validateTemp segítségévelvan korlátozva.
 
  	* humUILabel és humUIEntry: 2. sor várt páratarvalom bemenet, a bevitel a validateHum segítségével van korlátozva.
