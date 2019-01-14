@@ -27,21 +27,21 @@ SenseSystem(GUI.py): Egy tkinter alapú osztály.
 	4. createWidgets(): létrehozza a widgeteket  
 
 *createWidgets:
-	tempUILabel és tempUIEntry: 1. sor várt hőmérséklet bemenet, a bevitel a validateTemp segítségévelvan korlátozva.
-	humUILabel és humUIEntry: 2. sor várt páratarvalom bemenet, a bevitel a validateHum segítségével van korlátozva.
-	qtempEntry qtempButton / qhumEntry qhumButton: 3./4. sor aktuális hőmérséklet és páratartalom lekérése és megjelenítése.
-	startButton: autoRun indítása(rendszer futtatása)
-	stopButton: "auto" = False(rendszer leállítása)
-	quitButton: kilépés
+	* tempUILabel és tempUIEntry: 1. sor várt hőmérséklet bemenet, a bevitel a validateTemp segítségévelvan korlátozva.
+ 	* humUILabel és humUIEntry: 2. sor várt páratarvalom bemenet, a bevitel a validateHum segítségével van korlátozva.
+ 	* qtempEntry qtempButton / qhumEntry qhumButton: 3./4. sor aktuális hőmérséklet és páratartalom lekérése és megjelenítése.
+ 	* startButton: autoRun indítása(rendszer futtatása)
+ 	* stopButton: "auto" = False(rendszer leállítása)
+ 	* quitButton: kilépés
 
 *autoRun:
 	Ha a rendzser még nem fut akkor "auto" = True, és egy új szálon elindítja a cycle-t.
 
 *cycle:
-	bekapcsolja a kijelzőt.
-	létrehoz egy időzített eseményt ami a senseActivate-t futtatja
-	ezt az esemény addig futtatja amíg "auto" = True
-	amikor végez kikapcsolja a kijelzőt
+	* bekapcsolja a kijelzőt.
+	* létrehoz egy időzített eseményt ami a senseActivate-t futtatja
+	* ezt az esemény addig futtatja amíg "auto" = True
+	* amikor végez kikapcsolja a kijelzőt
 
 SSense: Sensehat üzemeltetés
 
