@@ -28,11 +28,17 @@ SenseSystem(GUI.py): Egy tkinter alapú osztály.
 
 *createWidgets:
 	* tempUILabel és tempUIEntry: 1. sor várt hőmérséklet bemenet, a bevitel a validateTemp segítségévelvan korlátozva.
+
  	* humUILabel és humUIEntry: 2. sor várt páratarvalom bemenet, a bevitel a validateHum segítségével van korlátozva.
+
  	* qtempEntry qtempButton / qhumEntry qhumButton: 3./4. sor aktuális hőmérséklet és páratartalom lekérése és megjelenítése.
+
  	* startButton: autoRun indítása(rendszer futtatása)
+
  	* stopButton: "auto" = False(rendszer leállítása)
+
  	* quitButton: kilépés
+
 
 *autoRun:
 	Ha a rendzser még nem fut akkor "auto" = True, és egy új szálon elindítja a cycle-t.
