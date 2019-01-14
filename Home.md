@@ -3,7 +3,7 @@ Mikro-elektromechanikai rendszer: SenseSystem
 Leírás:
 
 Raspberry-alapú hőmérséklet és páratartalom szabályozó rendszer.
-A rendszer egy hőmérő és egy páratartalom mérő segítségével figyeli az adott helyiség állapotát és a rendszer grafikus kezelőfelületén keresztül beállított optimális hőmérséklet és páratartalom alapján küld etherneten keresztül egy külső szabályozóeszköznek jeleket.
+A rendszer egy hőmérő és egy páratartalom mérő segítségével figyeli az adott helyiség állapotát és a rendszer grafikus kezelőfelületén keresztül beállított optimális hőmérséklet és páratartalom alapján küld etherneten keresztül egy külső szabályozóeszköznek parancsokat.
 
 Működtetés:
 
